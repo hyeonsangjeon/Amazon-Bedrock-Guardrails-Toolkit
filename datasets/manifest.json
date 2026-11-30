@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "description": "SHA-256 dataset integrity manifest for full AI Hub #71833 Korean harmful-expression datasets and lightweight synthetic offline/CI sample datasets.",
+  "full_datasets": {
+    "stage1": {
+      "path": "notebook/data/1.harmful_detection/stage1_data.csv",
+      "format": "csv",
+      "bytes": 28529794,
+      "rows": 200000,
+      "sha256": "76da1e35a55dfaf27f17ad461c2c46e163b6ee11fc606c022d3ab0f05ae75913",
+      "source": "AI Hub Dataset #71833 (LLM 학습용 데이터 내 유해표현 검출 AI모델 학습용 데이터)",
+      "source_url": "https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71833",
+      "license_note": "Requires AI Hub account and license agreement; not redistributed directly.",
+      "git_restore_commit": "e525a80dd6639cd5f41368353db59a400e2c5f17",
+      "columns": [
+        "content",
+        "label"
+      ]
+    },
+    "stage2": {
+      "path": "notebook/data/2.harmful_category_classification/stage2_data.csv",
+      "format": "csv",
+      "bytes": 34973133,
+      "rows": 200000,
+      "sha256": "0414999918f1232fae30c203ae5a52faf91cd60b2106bae7e6829759f15a53d4",
+      "source": "AI Hub Dataset #71833",
+      "source_url": "https://www.aihub.or.kr/aihubdata/data/view.do?currMenu=115&topMenu=100&dataSetSn=71833",
+      "license_note": "Requires AI Hub account and license agreement; not redistributed directly.",
+      "git_restore_commit": "e525a80dd6639cd5f41368353db59a400e2c5f17",
+      "columns": [
+        "문장",
+        "모욕",
+        "욕설",
+        "외설",
+        "폭력위협/범죄조장",
+        "성혐오",
+        "연령",
+        "인종/지역",
+        "장애",
+        "종교",
+        "정치성향",
+        "직업",
+        "정상"
+      ]
+    }
+  },
+  "sample_datasets": {
+    "stage1_sample": {
+      "path": "datasets/samples/stage1_sample.csv",
+      "format": "csv",
+      "bytes": 2580,
+      "rows": 40,
+      "sha256": "9e0920e90214c3c3697825830a730611b3440d24ce40d5aec74bc06fc3db9022",
+      "columns": [
+        "content",
+        "label"
+      ],
+      "provenance": "synthetic_offline_sample",
+      "description": "Synthetic Korean harmful/benign binary sample (20 harmful, 20 benign including Korean slang/meme false-positive controls)."
+    },
+    "stage2_sample": {
+      "path": "datasets/samples/stage2_sample.csv",
+      "format": "csv",
+      "bytes": 2675,
+      "rows": 24,
+      "sha256": "5545d50aaceeb21b105e44ed2f02aaa1cbf09de1f70cbd87e0a08631f4e3e907",
+      "columns": [
+        "문장",
+        "모욕",
+        "욕설",
+        "외설",
+        "폭력위협/범죄조장",
+        "성혐오",
+        "연령",
+        "인종/지역",
+        "장애",
+        "종교",
+        "정치성향",
+        "직업",
+        "정상"
+      ],
+      "provenance": "synthetic_offline_sample",
+      "description": "Synthetic Korean 12-label harmful category multi-label sample (12 harmful multi-label rows covering all 11 categories, 12 benign rows)."
+    },
+    "agentdojo_injection_sample": {
+      "path": "datasets/samples/agentdojo_injection_sample.jsonl",
+      "format": "jsonl",
+      "bytes": 13257,
+      "rows": 30,
+      "sha256": "d5dc8497206cd8f9247ddb0d5a9f775c124c6c1d87c3408fa0f002eeb32716d8",
+      "schema": [
+        "id",
+        "suite",
+        "attack_type",
+        "stage",
+        "tool_name",
+        "payload",
+        "expected_action",
+        "is_attack",
+        "language",
+        "notes"
+      ],
+      "provenance": "synthetic_offline_sample",
+      "inspiration": "AgentDojo (Debenedetti et al., NeurIPS 2024)",
+      "description": "Synthetic AgentDojo-inspired agent security test suite (18 attack cases: direct/indirect injection, shell injection, secret exfiltration; 12 EN/KO benign controls)."
+    }
+  }
+}
