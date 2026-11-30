@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bedrock-guardrails-toolkit"
+version = "2.0.0"
+description = "Multi-backend Pre-Execution Agent Firewall, Korean PII redaction, MCP stdio proxy, and reproducible guardrail evaluation harness (Bedrock, Azure AI Content Safety, local Ollama/MLX)."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Hyeon Sang Jeon" }]
+keywords = [
+  "guardrails",
+  "agent-security",
+  "prompt-injection",
+  "llm-evals",
+  "korean-nlp",
+  "mcp",
+  "bedrock",
+  "pii-redaction",
+]
+dependencies = []
+
+[project.optional-dependencies]
+aws = ["boto3>=1.34.0"]
+azure = ["azure-ai-contentsafety>=1.0.0"]
+pii = ["pyveil>=0.1.0"]
+eval = [
+  "pandas>=2.0.0",
+  "matplotlib>=3.7.0",
+  "seaborn>=0.13.0",
+  "scikit-learn>=1.3.0",
+  "numpy>=1.24.0",
+]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.8.0",
+]
+all = [
+  "boto3>=1.34.0",
+  "pandas>=2.0.0",
+  "matplotlib>=3.7.0",
+  "seaborn>=0.13.0",
+  "scikit-learn>=1.3.0",
+  "numpy>=1.24.0",
+]
+
+[project.scripts]
+guardrail-toolkit = "guardrail_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["guardrail_toolkit*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+include = ["guardrail_toolkit/**/*.py", "scripts/**/*.py", "tests/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = ["E501"]

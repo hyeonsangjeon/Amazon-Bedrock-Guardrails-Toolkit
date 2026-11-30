@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+      - "**"
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package with dev dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Lint with ruff
+        run: ruff check guardrail_toolkit scripts tests
+
+      - name: Run pytest suite
+        run: pytest -v
+
+      - name: Verify sample dataset integrity (SHA-256)
+        run: python scripts/fetch_datasets.py verify --mode sample
+
+      - name: Run reproducible offline evaluation
+        run: make eval
+
+      - name: Verify generated evaluation artifacts
+        run: |
+          test -s results/eval_results.json
+          test -s results/pareto_tradeoff.svg
+          test -s results/eval_summary.md
+          python -c "import json; data = json.load(open('results/eval_results.json', encoding='utf-8')); assert data"

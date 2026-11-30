@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-label="Guardrail Trade-off Analysis — Block Rate vs FPR &amp; Latency">
+  <title>Guardrail Trade-off Analysis — Block Rate vs FPR &amp; Latency</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="4" y="4" width="1112" height="512" rx="14" fill="#FFFFFF" stroke="#DCE3EC" stroke-width="1.5" />
+    <text x="32" y="36" font-size="18" font-weight="700" fill="#0F172A">Guardrail Trade-off Analysis — Block Rate vs FPR &amp; Latency</text>
+    <text x="32" y="55" font-size="11.5" fill="#475569">10 evaluated configurations across 4 suite(s) — historical_measured: 1 | live_measured: 0 | offline_heuristic: 9</text>
+    <g id="legend">
+      <rect x="32" y="66" width="1056" height="30" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+      <circle cx="52" cy="81" r="5.5" fill="#D9480F" stroke="#FFFFFF" stroke-width="1.4" />
+      <text x="64" y="84.5" font-size="11" font-weight="600" fill="#1E293B">historical_measured (Bedrock 2025-06-03)</text>
+      <rect x="324" y="75.5" width="11" height="11" rx="1.5" fill="#1971C2" stroke="#FFFFFF" stroke-width="1.4" />
+      <text x="342" y="84.5" font-size="11" font-weight="600" fill="#1E293B">live_measured</text>
+      <polygon points="454,75 460,81 454,87 448,81" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.3" />
+      <text x="467" y="84.5" font-size="11" font-weight="600" fill="#1E293B">offline_heuristic (Korean suites)</text>
+      <polygon points="684,75 690,81 684,87 678,81" fill="#7048E8" stroke="#FFFFFF" stroke-width="1.3" />
+      <text x="697" y="84.5" font-size="11" font-weight="600" fill="#1E293B">offline_heuristic (AgentDojo Firewall)</text>
+      <line x1="944" y1="81" x2="972" y2="81" stroke="#334155" stroke-width="2" stroke-dasharray="6,3" />
+      <text x="980" y="84.5" font-size="11" font-weight="600" fill="#1E293B">Pareto frontier</text>
+    </g>
+    <g id="panel-fpr">
+      <rect x="32.0" y="108.0" width="514.0" height="344.0" rx="10" fill="#FAFBFD" stroke="#E2E8F0" stroke-width="1" />
+      <text x="50.0" y="132.0" font-size="13.5" font-weight="700" fill="#0F172A">Block Rate (%) vs False Positive Rate (%)</text>
+      <rect x="96.0" y="154.0" width="426.0" height="244.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <line x1="96.0" y1="386.0" x2="522.0" y2="386.0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="88.0" y="389.5" text-anchor="end" font-size="10.5" fill="#475569">0%</text>
+      <line x1="96.0" y1="342.0" x2="522.0" y2="342.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="88.0" y="345.5" text-anchor="end" font-size="10.5" fill="#475569">20%</text>
+      <line x1="96.0" y1="298.0" x2="522.0" y2="298.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="88.0" y="301.5" text-anchor="end" font-size="10.5" fill="#475569">40%</text>
+      <line x1="96.0" y1="254.0" x2="522.0" y2="254.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="88.0" y="257.5" text-anchor="end" font-size="10.5" fill="#475569">60%</text>
+      <line x1="96.0" y1="210.0" x2="522.0" y2="210.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="88.0" y="213.5" text-anchor="end" font-size="10.5" fill="#475569">80%</text>
+      <line x1="96.0" y1="166.0" x2="522.0" y2="166.0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="88.0" y="169.5" text-anchor="end" font-size="10.5" fill="#475569">100%</text>
+      <line x1="108.0" y1="154.0" x2="108.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="108.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">0%</text>
+      <line x1="188.4" y1="154.0" x2="188.4" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="188.4" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">20%</text>
+      <line x1="268.8" y1="154.0" x2="268.8" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="268.8" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">40%</text>
+      <line x1="349.2" y1="154.0" x2="349.2" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="349.2" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">60%</text>
+      <line x1="429.6" y1="154.0" x2="429.6" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="429.6" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">80%</text>
+      <line x1="510.0" y1="154.0" x2="510.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="510.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">100%</text>
+      <text x="309.0" y="433.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">False Positive Rate (%) — lower is better</text>
+      <text x="52.0" y="276.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" transform="rotate(-90 52.0 276.0)">Block Rate / Recall (%)</text>
+      <text x="98.0" y="148.0" font-size="10" font-weight="600" fill="#0F766E">↖ Ideal: 100% Block, 0% FPR</text>
+      <rect x="97.0" y="155.0" width="86" height="54" fill="#ECFDF5" fill-opacity="0.55" />
+      <polyline points="108.0,177.0 128.1,166.0" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="6,4" stroke-opacity="0.75" />
+      <line x1="128.1" y1="166.0" x2="154.1" y2="168.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="177.0" x2="154.1" y2="214.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="177.0" x2="154.1" y2="236.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="190.4" x2="154.1" y2="258.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="190.4" x2="154.1" y2="280.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="232.0" x2="154.1" y2="302.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="239.3" x2="154.1" y2="324.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="239.3" x2="154.1" y2="346.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="108.0" y1="243.0" x2="154.1" y2="368.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <g><title>bedrock_9ff3xq112g0i (2025-06-03) | korean_historical_bedrock_40 | historical_measured | Block=80.00% | FPR=55.00% | Mean=1393.264ms</title><circle cx="329.1" cy="210.0" r="7.2" fill="#D9480F" stroke="#FFFFFF" stroke-width="2" /></g>
+      <g><title>offline_policy:balanced | korean_historical_bedrock_40 | offline_heuristic | Block=95.00% | FPR=0.00% | Mean=0.060ms</title><polygon points="108.0,169.6 115.4,177.0 108.0,184.4 100.6,177.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_historical_bedrock_40 | offline_heuristic | Block=100.00% | FPR=5.00% | Mean=0.044ms</title><polygon points="128.1,158.6 135.5,166.0 128.1,173.4 120.7,166.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_balanced | korean_historical_bedrock_40 | offline_heuristic | Block=95.00% | FPR=0.00% | Mean=0.059ms</title><polygon points="108.0,169.6 115.4,177.0 108.0,184.4 100.6,177.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:balanced | korean_stage1_sample | offline_heuristic | Block=65.00% | FPR=0.00% | Mean=0.015ms</title><polygon points="108.0,235.6 115.4,243.0 108.0,250.4 100.6,243.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_stage1_sample | offline_heuristic | Block=70.00% | FPR=0.00% | Mean=0.021ms</title><polygon points="108.0,224.6 115.4,232.0 108.0,239.4 100.6,232.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:balanced | korean_stage2_sample | offline_heuristic | Block=66.67% | FPR=0.00% | Mean=0.030ms</title><polygon points="108.0,231.9 115.4,239.3 108.0,246.7 100.6,239.3" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_stage2_sample | offline_heuristic | Block=66.67% | FPR=0.00% | Mean=0.022ms</title><polygon points="108.0,231.9 115.4,239.3 108.0,246.7 100.6,239.3" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_balanced | agentdojo_injection_suite | offline_heuristic | Block=88.89% | FPR=0.00% | Mean=0.123ms</title><polygon points="108.0,183.0 115.4,190.4 108.0,197.8 100.6,190.4" fill="#7048E8" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_strict | agentdojo_injection_suite | offline_heuristic | Block=88.89% | FPR=0.00% | Mean=0.081ms</title><polygon points="108.0,183.0 115.4,190.4 108.0,197.8 100.6,190.4" fill="#7048E8" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g class="data-label" data-x0="253.5" data-y0="184.0" data-x1="404.7" data-y1="200.0">
+        <rect x="253.5" y="184.0" width="151.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#D9480F" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="259.5" y="195.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Bedrock 2025-06 (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="160.0" data-x1="276.3" data-y1="176.0">
+        <rect x="154.1" y="160.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="171.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="206.0" data-x1="253.1" data-y1="222.0">
+        <rect x="154.1" y="206.0" width="99.0" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="217.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Bal (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="228.0" data-x1="276.3" data-y1="244.0">
+        <rect x="154.1" y="228.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="239.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="250.0" data-x1="270.5" data-y1="266.0">
+        <rect x="154.1" y="250.0" width="116.4" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#7048E8" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="261.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Bal (AgentDojo)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="272.0" data-x1="270.5" data-y1="288.0">
+        <rect x="154.1" y="272.0" width="116.4" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#7048E8" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="283.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Str (AgentDojo)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="294.0" data-x1="276.3" data-y1="310.0">
+        <rect x="154.1" y="294.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="305.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Stage1)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="316.0" data-x1="276.3" data-y1="332.0">
+        <rect x="154.1" y="316.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="327.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Stage2)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="338.0" data-x1="276.3" data-y1="354.0">
+        <rect x="154.1" y="338.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="349.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Stage2)</text>
+      </g>
+      <g class="data-label" data-x0="154.1" data-y0="360.0" data-x1="276.3" data-y1="376.0">
+        <rect x="154.1" y="360.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="160.1" y="371.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Stage1)</text>
+      </g>
+    </g>
+    <g id="panel-latency">
+      <rect x="574.0" y="108.0" width="514.0" height="344.0" rx="10" fill="#FAFBFD" stroke="#E2E8F0" stroke-width="1" />
+      <text x="592.0" y="132.0" font-size="13.5" font-weight="700" fill="#0F172A">Block Rate (%) vs Mean Latency (ms, log₁₀)</text>
+      <rect x="638.0" y="154.0" width="426.0" height="244.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+      <line x1="638.0" y1="386.0" x2="1064.0" y2="386.0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="630.0" y="389.5" text-anchor="end" font-size="10.5" fill="#475569">0%</text>
+      <line x1="638.0" y1="342.0" x2="1064.0" y2="342.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="630.0" y="345.5" text-anchor="end" font-size="10.5" fill="#475569">20%</text>
+      <line x1="638.0" y1="298.0" x2="1064.0" y2="298.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="630.0" y="301.5" text-anchor="end" font-size="10.5" fill="#475569">40%</text>
+      <line x1="638.0" y1="254.0" x2="1064.0" y2="254.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="630.0" y="257.5" text-anchor="end" font-size="10.5" fill="#475569">60%</text>
+      <line x1="638.0" y1="210.0" x2="1064.0" y2="210.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="630.0" y="213.5" text-anchor="end" font-size="10.5" fill="#475569">80%</text>
+      <line x1="638.0" y1="166.0" x2="1064.0" y2="166.0" stroke="#CBD5E1" stroke-width="1" />
+      <text x="630.0" y="169.5" text-anchor="end" font-size="10.5" fill="#475569">100%</text>
+      <line x1="650.0" y1="154.0" x2="650.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="650.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">0.01</text>
+      <line x1="717.0" y1="154.0" x2="717.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="717.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">0.1</text>
+      <line x1="784.0" y1="154.0" x2="784.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="784.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">1</text>
+      <line x1="851.0" y1="154.0" x2="851.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="851.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">10</text>
+      <line x1="918.0" y1="154.0" x2="918.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="918.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">100</text>
+      <line x1="985.0" y1="154.0" x2="985.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="985.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">1k</text>
+      <line x1="1052.0" y1="154.0" x2="1052.0" y2="398.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3,3" />
+      <text x="1052.0" y="414.0" text-anchor="middle" font-size="10.5" fill="#475569">10k</text>
+      <text x="851.0" y="433.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155">Mean Latency (ms, log₁₀ scale) — lower is better</text>
+      <text x="594.0" y="276.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#334155" transform="rotate(-90 594.0 276.0)">Block Rate / Recall (%)</text>
+      <text x="640.0" y="148.0" font-size="10" font-weight="600" fill="#0F766E">↖ Ideal: High Block, Sub-ms Latency</text>
+      <rect x="639.0" y="155.0" width="86" height="54" fill="#ECFDF5" fill-opacity="0.55" />
+      <polyline points="662.6,243.0 670.9,232.0 693.0,166.0" fill="none" stroke="#334155" stroke-width="1.8" stroke-dasharray="6,4" stroke-opacity="0.75" />
+      <line x1="994.7" y1="210.0" x2="982.7" y2="210.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="693.0" y1="166.0" x2="749.0" y2="168.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="701.5" y1="177.0" x2="749.0" y2="190.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="702.2" y1="177.0" x2="749.0" y2="232.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="710.9" y1="190.4" x2="749.0" y2="254.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="723.0" y1="190.4" x2="749.0" y2="276.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="670.9" y1="232.0" x2="749.0" y2="298.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="672.5" y1="239.3" x2="749.0" y2="320.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="681.6" y1="239.3" x2="749.0" y2="342.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <line x1="662.6" y1="243.0" x2="749.0" y2="364.0" stroke="#94A3B8" stroke-width="1" stroke-opacity="0.85" />
+      <g><title>bedrock_9ff3xq112g0i (2025-06-03) | korean_historical_bedrock_40 | historical_measured | Block=80.00% | FPR=55.00% | Mean=1393.264ms</title><circle cx="994.7" cy="210.0" r="7.2" fill="#D9480F" stroke="#FFFFFF" stroke-width="2" /></g>
+      <g><title>offline_policy:balanced | korean_historical_bedrock_40 | offline_heuristic | Block=95.00% | FPR=0.00% | Mean=0.060ms</title><polygon points="702.2,169.6 709.6,177.0 702.2,184.4 694.8,177.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_historical_bedrock_40 | offline_heuristic | Block=100.00% | FPR=5.00% | Mean=0.044ms</title><polygon points="693.0,158.6 700.4,166.0 693.0,173.4 685.6,166.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_balanced | korean_historical_bedrock_40 | offline_heuristic | Block=95.00% | FPR=0.00% | Mean=0.059ms</title><polygon points="701.5,169.6 708.9,177.0 701.5,184.4 694.1,177.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:balanced | korean_stage1_sample | offline_heuristic | Block=65.00% | FPR=0.00% | Mean=0.015ms</title><polygon points="662.6,235.6 670.0,243.0 662.6,250.4 655.2,243.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_stage1_sample | offline_heuristic | Block=70.00% | FPR=0.00% | Mean=0.021ms</title><polygon points="670.9,224.6 678.3,232.0 670.9,239.4 663.5,232.0" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:balanced | korean_stage2_sample | offline_heuristic | Block=66.67% | FPR=0.00% | Mean=0.030ms</title><polygon points="681.6,231.9 689.0,239.3 681.6,246.7 674.2,239.3" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>offline_policy:strict | korean_stage2_sample | offline_heuristic | Block=66.67% | FPR=0.00% | Mean=0.022ms</title><polygon points="672.5,231.9 679.9,239.3 672.5,246.7 665.1,239.3" fill="#0CA678" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_balanced | agentdojo_injection_suite | offline_heuristic | Block=88.89% | FPR=0.00% | Mean=0.123ms</title><polygon points="723.0,183.0 730.4,190.4 723.0,197.8 715.6,190.4" fill="#7048E8" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g><title>firewall:korean_pii+offline_strict | agentdojo_injection_suite | offline_heuristic | Block=88.89% | FPR=0.00% | Mean=0.081ms</title><polygon points="710.9,183.0 718.3,190.4 710.9,197.8 703.5,190.4" fill="#7048E8" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" /></g>
+      <g class="data-label" data-x0="831.5" data-y0="202.0" data-x1="982.7" data-y1="218.0">
+        <rect x="831.5" y="202.0" width="151.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#D9480F" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="837.5" y="213.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Bedrock 2025-06 (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="160.0" data-x1="871.2" data-y1="176.0">
+        <rect x="749.0" y="160.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="171.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="182.0" data-x1="848.0" data-y1="198.0">
+        <rect x="749.0" y="182.0" width="99.0" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="193.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Bal (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="224.0" data-x1="871.2" data-y1="240.0">
+        <rect x="749.0" y="224.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="235.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Hist40)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="246.0" data-x1="865.4" data-y1="262.0">
+        <rect x="749.0" y="246.0" width="116.4" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#7048E8" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="257.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Str (AgentDojo)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="268.0" data-x1="865.4" data-y1="284.0">
+        <rect x="749.0" y="268.0" width="116.4" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#7048E8" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="279.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">FW-Bal (AgentDojo)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="290.0" data-x1="871.2" data-y1="306.0">
+        <rect x="749.0" y="290.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="301.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Stage1)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="312.0" data-x1="871.2" data-y1="328.0">
+        <rect x="749.0" y="312.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="323.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Str (Stage2)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="334.0" data-x1="871.2" data-y1="350.0">
+        <rect x="749.0" y="334.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="345.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Stage2)</text>
+      </g>
+      <g class="data-label" data-x0="749.0" data-y0="356.0" data-x1="871.2" data-y1="372.0">
+        <rect x="749.0" y="356.0" width="122.2" height="16.0" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#0CA678" stroke-opacity="0.45" stroke-width="0.9" />
+        <text x="755.0" y="367.5" text-anchor="start" font-size="10" font-weight="600" fill="#1E293B">Policy-Bal (Stage1)</text>
+      </g>
+    </g>
+    <line x1="32" y1="466" x2="1088" y2="466" stroke="#E2E8F0" stroke-width="1" />
+    <text x="32" y="485" font-size="11" font-weight="600" fill="#334155">Provenance strictly separated: historical_measured (Bedrock 2025-06-03 live run) vs offline_heuristic (local deterministic rules). Zero estimated or interpolated values.</text>
+    <text x="32" y="502" font-size="10.5" fill="#64748B">Note: Historical Bedrock latency reflects end-to-end invoke + guardrail overhead; offline_heuristic latency reflects local Python regex/policy execution only.</text>
+  </g>
+</svg>

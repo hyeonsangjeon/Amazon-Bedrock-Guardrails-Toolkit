@@ -3,7 +3,14 @@ bedrock-python-sdk.zip
 verification
 
 __pycache__/
+*.py[cod]
+.venv/
 .venv
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
 .DS_Store
 .devcontainer/
 *.excalidraw
@@ -11,5 +18,11 @@ specul*
 specilat*
 quantiz*
 llama3*
-*.txt
 .ipynb_checkpoints
+
+# Full AI Hub #71833 CSV datasets (fetched on demand via scripts/fetch_datasets.py)
+notebook/data/**/*.csv
+
+# Generated evaluation & audit outputs
+results/
+*.audit.jsonl
